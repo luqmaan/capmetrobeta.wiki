@@ -1,3 +1,1 @@
 This repo contains some code and data related to setting up a [OneBusAway](https://github.com/OneBusAway/onebusaway/wiki) instance for Austin using the [GTFS](https://developers.google.com/transit/gtfs/) and [GTFS-realtime (GTFS-RT)](https://developers.google.com/transit/gtfs-realtime) data provided by CapMetro.
-
-This wiki has a list of issues related to the GTFS and GTFS-RT feeds provided by CapMetro.
